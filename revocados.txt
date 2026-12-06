@@ -1,0 +1,6 @@
+# KAE-SIACE — equipos revocados
+# Un código de equipo por línea (con o sin guiones).
+# Mientras este archivo no tenga códigos, nadie está revocado.
+# Para revocar: pega aquí el código del equipo y guarda (Commit changes).
+# Para perdonar: borra su línea y guarda.
+# El programa lee esta lista desde la v2.17.2.
