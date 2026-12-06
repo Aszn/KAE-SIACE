@@ -4,3 +4,4 @@
 # Para revocar: pega aquí el código del equipo y guarda (Commit changes).
 # Para perdonar: borra su línea y guarda.
 # El programa lee esta lista desde la v2.17.2.
+37EE-2397-45E8-B59F
